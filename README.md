@@ -8,6 +8,12 @@ Questions and problems: open an issue here.
 
 Versions of the iPad and iPhone app. The Mac and Windows version gets the same features; its own version numbers and notes are on [GitHub](https://github.com/ericdano/AerophoneEditor/releases). The Android app starts at 1.3.
 
+### 1.3.1 (December 2026)
+
+- Parameter names are shown in full instead of being cut off with “…”.
+- The Breath and Bend readouts in the status bar keep a fixed width, so they no longer jump around.
+- The App Store page is now also in German and Japanese, and the German wording in the app is better.
+
 ### 1.3 (December 2026)
 
 - Back up user tones and System settings along with your scenes, and restore any of them; each item is read back and checked.
