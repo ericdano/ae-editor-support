@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AE-20/30 Editor Support</title>
-  <meta name="description" content="Help and support for AE-20/30 Editor, the iPad editor for the Roland Aerophone AE-20 and AE-30.">
+  <meta name="description" content="Help and support for AE-20/30 Editor, the iPad and iPhone editor for the Roland Aerophone AE-20 and AE-30.">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -14,7 +14,7 @@
     <img src="icon.png" alt="">
     <div>
       <h1>AE-20/30 Editor</h1>
-      <p class="lead">A scene and tone editor for the Roland Aerophone AE-20 and Aerophone Pro AE-30, for iPad.</p>
+      <p class="lead">A scene and tone editor for the Roland Aerophone AE-20 and Aerophone Pro AE-30, for iPad and iPhone.</p>
     </div>
   </header>
   <nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a></nav>
@@ -44,7 +44,28 @@
       <li>Close Roland's own Aerophone app while editing, so the two apps don't conflict.</li>
       <li>No instrument at hand? Tap <strong>Try Demo</strong> to explore every screen with a simulated Aerophone. Nothing is sent over MIDI.</li>
       <li>On the Live tab, the « and » buttons hide the scene list and setlist so the knobs fill the screen.</li>
+      <li><strong>A/B compare:</strong> once a scene has edits, the <strong>A | B</strong> switch in the top bar plays the original (<strong>B</strong>) so you can hear the difference, and <strong>A</strong> brings your edits back. While B plays, the scene can't be edited or saved. Touch and hold the switch for <strong>Use Current as Original</strong>.</li>
+      <li><strong>Favorites and tags:</strong> touch and hold a scene in the scene list, or a tone in the tone picker, to add it to Favorites (★) or give it tags. The ★ chip shows only favorites; the tag menu next to the search field shows one tag. On a computer, right-click instead.</li>
+      <li><strong>Language:</strong> the editor follows your device's language in English, German (Deutsch) or Japanese (日本語). Settings ▸ <strong>Language</strong> picks one. Parameter names stay as the Aerophone shows them.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Setlists and pedals</h2>
+    <ul>
       <li>Setlist entries keep their own copy of each scene. An edited entry is stored in an empty user scene (named INIT SCENE), counting down from U12-50.</li>
+      <li><strong>Move a setlist to another device:</strong> in the setlist's ⋯ menu, <strong>Export Setlist…</strong> saves it as one <code>.aesetlist</code> file (to Files, iCloud Drive and so on). <strong>Import Setlist…</strong> on the other iPad, iPhone or computer adds it as a new setlist.</li>
+      <li><strong>Page turners and pedals:</strong> on the Live tab, a Bluetooth page turner steps through the setlist: Page Down, → or Space for the next entry, Page Up or ← for the previous one.</li>
+      <li>Settings ▸ <strong>Pedals &amp; Page Turners</strong> changes those keys and can <strong>Learn</strong> a MIDI message instead, such as a footswitch on a MIDI pedal board (choose it as <strong>Control input</strong>). A pedal that sends a controller counts when it goes to 64 or above, once per press.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Backing up</h2>
+    <ul>
+      <li><strong>Back Up…</strong> (below the scene list, or in the ☰ menu) saves your user scenes, user tones and System settings in one <code>.syx</code> file. Tick what to include.</li>
+      <li>To read a stored tone, the editor briefly plays each one on Part 1, then puts Part 1's own tone back, including unsaved edits. Over USB this takes about half a second per tone.</li>
+      <li><strong>Restore Backup…</strong> lists what a backup holds, with a checkbox for each kind, and reads every item back after writing it to check it. System settings are only restored when you tick them, and the editor asks once more before writing them. Restoring replaces what is stored in those slots, so make a fresh backup first.</li>
     </ul>
   </div>
 
@@ -55,6 +76,7 @@
       <li><strong>Import:</strong> on the <strong>Tone</strong> tab, pick the part and tap <strong>Import…</strong>, then choose a ZEN-Core tone file (<code>.svz</code>) or a tone exported from ZENOLOGY as a <code>.bin</code> file. The part plays the new tone right away.</li>
       <li>An import changes the part's current tone only. To keep it, use <strong>Save Tone…</strong> to store it in a user tone.</li>
       <li><strong>Export:</strong> <strong>Export…</strong> on the Tone tab saves the part's tone as a <code>.svz</code> file that ZENOLOGY can open.</li>
+      <li><strong>Many tones at once:</strong> <strong>Export Tones to ZENOLOGY…</strong> in the ☰ menu saves up to 128 user tones as one ZENOLOGY tone bank (<code>.bin</code>). <strong>Convert Backup Tones to ZENOLOGY…</strong> does the same with the tones in a backup file, without the instrument.</li>
       <li>The part must play a ZEN-Core tone. Three minor settings (Velocity Control, PMT Level Curve and Portamento Curve Type) aren't carried over yet.</li>
     </ul>
   </div>
