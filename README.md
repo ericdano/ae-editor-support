@@ -4,6 +4,8 @@ Support and privacy pages for <a href="https://github.com/ericdano/AerophoneEdit
 
 Questions and problems: open an issue here.
 
+If you find it useful, you can [buy me a coffee](https://buymeacoffee.com/ericdannewitz).
+
 ## Version history
 
 Versions of the iPad and iPhone app. The Mac and Windows version gets the same features; its own version numbers and notes are on [GitHub](https://github.com/ericdano/AerophoneEditor/releases). The Android app starts at 1.3.
