@@ -1,6 +1,6 @@
 # AE-20/30 Editor support
 
-Support and privacy pages for AE-20/30 Editor, the iPad, iPhone and Android editor for the Roland Aerophone AE-20 and AE-30 (and its desktop version, Aerophone Editor): https://ericdano.github.io/ae-editor-support/
+Support and privacy pages for <a href="https://github.com/ericdano/AerophoneEditor">AE-20/30 Editor</a>, <a href="https://apps.apple.com/us/app/ae-20-30-editor/id6840228203">the iPad</a>, <a href="https://apps.apple.com/us/app/ae-20-30-editor/id6840228203">iPhone</a> and Android editor for the Roland Aerophone AE-20 and AE-30 (and its desktop version, Aerophone Editor): https://ericdano.github.io/ae-editor-support/
 
 Questions and problems: open an issue here.
 
